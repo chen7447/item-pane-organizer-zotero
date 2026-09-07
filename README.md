@@ -36,6 +36,7 @@
 8. 按住列表中的一行，将它拖动到目标位置后松开。
 
 ## 面板类型说明
+<img width="580" height="1206" alt="image" src="https://github.com/user-attachments/assets/0b33bd0d-3487-414a-a0ee-eac61ed65e19" />
 
 ### 原生面板
 
